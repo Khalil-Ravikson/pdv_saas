@@ -1,0 +1,5 @@
+# Supabase CLI local/link state (contains project ref, pooler URL, etc.)
+**/supabase/.temp/
+
+# Claude Code local-only settings (not meant for version control)
+.claude/settings.local.json

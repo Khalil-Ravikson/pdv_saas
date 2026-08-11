@@ -1,0 +1,8 @@
+{
+  "name": "pdv-saas-tooling",
+  "private": true,
+  "description": "Tooling apenas para o Supabase CLI local (via npx). Não faz parte do app Flutter.",
+  "devDependencies": {
+    "supabase": "^2.113.0"
+  }
+}
